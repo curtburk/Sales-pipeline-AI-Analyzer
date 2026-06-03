@@ -1,0 +1,26 @@
+Deal Name,Account,Industry,Sales Rep,Stage Lost,Amount,Close Date,Days in Pipeline,Loss Reason,Competitor,Lead Source,Region,Product Line,Discount Offered,Next Steps Completed
+Acme Corp Platform Deal,Acme Corp,Manufacturing,Sarah Chen,Negotiation,185000,2026-01-14,72,Price,Dell,Inbound,West,ZGX Fury,12,Yes
+Beacon Health EHR Migration,Beacon Health,Healthcare,Marcus Lee,Proposal,94000,2026-01-22,45,No Decision,None,Trade Show,Southeast,ZGX Nano,0,No
+TechVault Cloud Transition,TechVault Inc,Technology,Sarah Chen,Discovery,42000,2026-02-03,18,Lost to Competitor,Lenovo,Partner Referral,West,Z Workstation,5,Yes
+Meridian Federal Refresh,Meridian DoD,Federal,James Okafor,Negotiation,310000,2026-02-11,91,Budget Cut,None,Direct Outreach,East,ZGX Fury,8,Yes
+Greenfield Univ Lab Build,Greenfield Univ,Higher Ed,Priya Sharma,Proposal,67000,2026-02-18,34,No Decision,None,Inbound,Midwest,ZGX Nano,0,No
+Pinnacle Mfg AI Inspection,Pinnacle Mfg,Manufacturing,Marcus Lee,Technical Eval,128000,2026-02-25,56,Technical Gap,NVIDIA DGX,Trade Show,Southeast,ZGX Fury,10,Yes
+Orion Financial Analytics,Orion Financial,Finance,Sarah Chen,Negotiation,215000,2026-03-04,83,Price,Supermicro,Partner Referral,West,Z Workstation,15,Yes
+Summit County Schools,Summit County,SLED,Priya Sharma,Discovery,38000,2026-03-10,21,Budget Cut,None,Inbound,Midwest,ZGX Nano,0,No
+DataStream Media Render,DataStream Media,Media,James Okafor,Proposal,156000,2026-03-18,62,Lost to Competitor,Dell,Direct Outreach,East,Z Workstation,7,Yes
+Atlas Logistics Fleet AI,Atlas Logistics,Transportation,Marcus Lee,Technical Eval,89000,2026-03-25,48,No Champion,None,Trade Show,Southeast,ZGX Nano,5,No
+Redwood Health Network,Redwood Health,Healthcare,Sarah Chen,Negotiation,275000,2026-04-02,95,Timing,None,Partner Referral,West,ZGX Fury,12,Yes
+Cobalt Defense Secure AI,Cobalt Defense,Federal,James Okafor,Proposal,198000,2026-04-09,40,Lost to Competitor,Dell,Direct Outreach,East,ZGX Fury,0,No
+FairView Academy Labs,FairView Academy,Higher Ed,Priya Sharma,Discovery,31000,2026-04-15,15,Budget Cut,None,Inbound,Midwest,ZGX Nano,0,No
+NovaChem Process Opt,NovaChem,Manufacturing,Marcus Lee,Negotiation,142000,2026-04-22,77,Price,Lenovo,Trade Show,Southeast,ZGX Fury,18,Yes
+Pacific Mutual Risk Model,Pacific Mutual,Finance,Sarah Chen,Technical Eval,167000,2026-04-30,52,Technical Gap,NVIDIA DGX,Partner Referral,West,ZGX Fury,8,Yes
+Ironclad DoD Edge Deploy,Ironclad Systems,Federal,James Okafor,Negotiation,420000,2026-05-06,104,Timing,None,Direct Outreach,East,ZGX Fury,5,Yes
+Lakeview Medical Imaging,Lakeview Medical,Healthcare,Priya Sharma,Proposal,73000,2026-05-12,29,No Decision,None,Inbound,Midwest,ZGX Nano,0,No
+Vertex Semiconductor QC,Vertex Semi,Manufacturing,Marcus Lee,Technical Eval,195000,2026-05-19,68,Lost to Competitor,Supermicro,Trade Show,Southeast,Z Workstation,10,Yes
+Sterling Bank Fraud AI,Sterling Bank,Finance,Sarah Chen,Negotiation,238000,2026-05-24,88,Price,Dell,Partner Referral,West,ZGX Fury,14,Yes
+Centennial ISD Refresh,Centennial ISD,SLED,Priya Sharma,Discovery,44000,2026-05-28,22,Budget Cut,None,Inbound,Midwest,ZGX Nano,0,No
+Trident Naval Analytics,Trident Systems,Federal,James Okafor,Proposal,285000,2026-06-01,55,No Champion,None,Direct Outreach,East,ZGX Fury,0,No
+Brightline Energy Grid AI,Brightline Energy,Energy,Marcus Lee,Negotiation,162000,2026-06-03,79,Lost to Competitor,Lenovo,Trade Show,Southeast,ZGX Nano,8,Yes
+Cascade Health Remote Dx,Cascade Health,Healthcare,Sarah Chen,Technical Eval,118000,2026-06-03,43,Technical Gap,NVIDIA DGX,Partner Referral,West,ZGX Nano,5,Yes
+Keystone County 911 AI,Keystone County,SLED,James Okafor,Proposal,56000,2026-06-03,31,No Decision,None,Direct Outreach,East,ZGX Nano,0,No
+Quarry Materials Predict,Quarry Materials,Manufacturing,Priya Sharma,Discovery,82000,2026-06-03,19,Price,Supermicro,Inbound,Midwest,Z Workstation,0,No
